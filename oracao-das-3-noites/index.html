@@ -26,7 +26,14 @@ h2{text-align:center;color:#493523;font-size:clamp(1.7rem,5vw,2.4rem);font-weigh
   .cover h1{font-size:38pt}
   .cover h2{font-size:17pt}
   .book{width:auto;max-width:none;margin:0;padding:0;background:#fff;box-shadow:none;border:0}
-  /* Cada capítulo começa em uma nova folha e seu título fica unido ao texto seguinte. */
+
+  /* Mantém o marcador e o título de cada capítulo juntos no início da página. */
+  .chapter-heading{break-before:page;page-break-before:always;break-inside:avoid;page-break-inside:avoid;display:flow-root;margin:0 0 8mm}
+  .chapter-heading .chapter-start{break-before:auto!important;page-break-before:auto!important;margin-top:0}
+  .chapter-heading h2{break-before:avoid!important;page-break-before:avoid!important;break-after:avoid!important;page-break-after:avoid!important;margin-top:5mm;margin-bottom:5mm}
+  .chapter-heading + p{break-before:avoid-page;page-break-before:avoid}
+
+  /* Cada capítulo começa em uma nova folha. */
   .chapter-start{display:block;break-before:page;page-break-before:always;break-after:avoid-page;page-break-after:avoid}
   .chapter-start + h2{break-before:avoid-page;page-break-before:avoid;break-after:avoid-page;page-break-after:avoid}
   h2,h3{break-after:avoid-page;page-break-after:avoid}
@@ -55,7 +62,7 @@ h2{text-align:center;color:#493523;font-size:clamp(1.7rem,5vw,2.4rem);font-weigh
 <nav class="contents"><h3>O que você encontrará</h3><ol><li>O manuscrito que não deveria ter sido aberto</li><li>A primeira noite — A abertura dos caminhos</li><li>A segunda noite — O despertar da abundância</li><li>A terceira noite — O segredo de receber</li><li>A oração completa das três noites</li><li>Depois da terceira noite — A prática dos sete dias</li><li>Epílogo — As páginas agora estão em suas mãos</li></ol></nav>
 <div class="divider"></div>
 
-<p class="kicker chapter-start">Capítulo 1</p><h2>O manuscrito que não deveria ter sido aberto</h2>
+<div class="chapter-heading"><p class="kicker chapter-start">Capítulo 1</p><h2>O manuscrito que não deveria ter sido aberto</h2></div>
 <p class="lead">Existem conhecimentos que atravessam gerações sem jamais serem escritos em livros.</p>
 <p>Palavras sussurradas ao pé de uma vela. Orações pronunciadas em silêncio. Segredos guardados por aqueles que acreditavam que certas coisas não deveriam ser entregues a qualquer pessoa.</p>
 <p>Entre esses antigos ensinamentos, existe uma história sobre três páginas.</p>
@@ -94,7 +101,7 @@ h2{text-align:center;color:#493523;font-size:clamp(1.7rem,5vw,2.4rem);font-weigh
 <blockquote>“Não procure receber aquilo que ainda não se permitiu reconhecer. Primeiro, abra os caminhos. Depois, desperte a abundância. Por fim, aprenda a receber.”</blockquote>
 <p><strong>A primeira página está prestes a ser revelada.</strong></p>
 
-<div class="divider"></div><p class="kicker chapter-start">Capítulo 2 · Primeira noite</p><h2>A abertura dos caminhos</h2><p class="kicker">A chave que desperta os caminhos</p>
+<div class="divider"></div><div class="chapter-heading"><p class="kicker chapter-start">Capítulo 2 · Primeira noite</p><h2>A abertura dos caminhos</h2></div><p class="kicker">A chave que desperta os caminhos</p>
 <blockquote>“Nenhuma porta se abre para aquele que permanece diante dela acreditando que nasceu para viver do lado de fora.”</blockquote>
 <p>Assim começava a primeira página. A guardiã havia escrito essas palavras antes de apresentar o primeiro ensinamento. Ao lado delas, três palavras estavam registradas em letras delicadas, separadas por pequenos símbolos que lembravam antigas fechaduras.</p>
 <div class="words"><div class="word">DESPERTAR</div><div class="word">LIBERTAÇÃO</div><div class="word">CAMINHO</div></div>
@@ -140,7 +147,7 @@ h2{text-align:center;color:#493523;font-size:clamp(1.7rem,5vw,2.4rem);font-weigh
 <blockquote>“Não procures a segunda página antes que a primeira tenha sido compreendida.<br><br>O despertar revela aquilo que estava oculto. A libertação permite abandonar aquilo que já não serve. Mas ainda falta conhecer o segredo que transforma o desejo em abundância.<br><br>Amanhã, quando a segunda noite chegar, três novas palavras serão reveladas. E uma delas guarda o nome daquilo que tantos procuram durante toda a vida.”</blockquote>
 <p><strong>As três primeiras palavras foram reveladas.</strong></p>
 
-<div class="divider"></div><p class="kicker chapter-start">Capítulo 3 · Segunda noite</p><h2>O despertar da abundância</h2><p class="kicker">O segredo que transforma o olhar daquele que deseja prosperar</p>
+<div class="divider"></div><div class="chapter-heading"><p class="kicker chapter-start">Capítulo 3 · Segunda noite</p><h2>O despertar da abundância</h2></div><p class="kicker">O segredo que transforma o olhar daquele que deseja prosperar</p>
 <blockquote>“Aquele que procura a abundância precisa primeiro aprender a reconhecê-la, pois existem riquezas que passam diante dos olhos daqueles que só conseguem enxergar aquilo que lhes falta.”</blockquote>
 <p>A segunda noite começava com uma frase diferente de todas as outras. A guardiã havia escrito aquelas palavras no alto da página, utilizando uma tinta dourada que, mesmo depois de tantos anos, ainda parecia conservar seu brilho.</p>
 <p>A primeira noite havia ensinado a abrir os caminhos. Agora, a segunda página revelaria como preparar o coração e a mente para uma vida de prosperidade.</p>
@@ -195,7 +202,7 @@ h2{text-align:center;color:#493523;font-size:clamp(1.7rem,5vw,2.4rem);font-weigh
 <p>A guardiã encerrou a mensagem com uma frase:</p><blockquote>“Não há sentido em abrir os caminhos se não souberes reconhecer aquilo que chega até ti.”</blockquote>
 <p><strong>Seis palavras foram reveladas. Três ainda permanecem escondidas.</strong></p>
 
-<div class="divider"></div><p class="kicker chapter-start">Capítulo 4 · Terceira noite</p><h2>O segredo de receber</h2><p class="kicker">A última revelação das nove palavras</p>
+<div class="divider"></div><div class="chapter-heading"><p class="kicker chapter-start">Capítulo 4 · Terceira noite</p><h2>O segredo de receber</h2></div><p class="kicker">A última revelação das nove palavras</p>
 <p>A terceira noite era diferente das anteriores. A guardiã dizia que, entre todas as páginas do manuscrito, aquela era a que deveria ser lida com maior atenção. Não porque escondesse uma promessa de riqueza imediata, mas porque guardava o ensinamento que completava toda a jornada.</p>
 <p>As duas primeiras páginas haviam revelado seis palavras. Na primeira, o leitor aprendeu a despertar, libertar-se dos pensamentos que alimentavam a escassez e reconhecer novos caminhos. Na segunda, descobriu a importância da fé, da abundância e da sintonia entre aquilo que desejava e suas próprias atitudes.</p>
 <p>Mas ainda faltava compreender uma coisa. Por que tantas pessoas passam a vida desejando prosperidade e, mesmo quando conquistam alguma coisa, continuam vivendo como se estivessem prestes a perder tudo?</p>
@@ -245,7 +252,7 @@ h2{text-align:center;color:#493523;font-size:clamp(1.7rem,5vw,2.4rem);font-weigh
 <p>Leia as nove palavras lentamente:</p><p class="lead" style="text-align:center">DESPERTAR · LIBERTAÇÃO · CAMINHO · FÉ · ABUNDÂNCIA · SINTONIA · GRATIDÃO · CONFIANÇA · RECEBIMENTO</p>
 <p>Agora, respire profundamente. Relembre o que escreveu sobre seus desejos, suas conquistas e aquilo que pretende transformar. Pense na vida que deseja construir. Quando estiver preparado, leia a oração completa.</p>
 
-<div class="divider"></div><p class="kicker chapter-start">Capítulo 5</p><h2>A oração completa das 3 noites</h2><p class="kicker">As nove palavras foram reveladas. As três páginas foram reunidas.</p>
+<div class="divider"></div><div class="chapter-heading"><p class="kicker chapter-start">Capítulo 5</p><h2>A oração completa das 3 noites</h2></div><p class="kicker">As nove palavras foram reveladas. As três páginas foram reunidas.</p>
 <p>A guardiã deixou a oração completa registrada no final do manuscrito. Segundo a lenda, ela deveria ser pronunciada com calma, compreendendo cada frase e reconhecendo o significado de cada palavra.</p>
 <h3>A oração das três noites</h3>
 <div class="prayer">
@@ -269,7 +276,7 @@ h2{text-align:center;color:#493523;font-size:clamp(1.7rem,5vw,2.4rem);font-weigh
 <blockquote>“Não guardes estas palavras apenas na memória.<br><br>Leva seus ensinamentos para teus dias.<br><br>Quando uma oportunidade surgir, reconhece-a.<br><br>Quando uma dificuldade aparecer, não permitas que ela destrua tua confiança.<br><br>Quando uma conquista chegar, agradece.<br><br>E quando teus caminhos parecerem fechados novamente, lembra-te de que sempre podes recomeçar.<br><br>A oração termina nesta página. Mas o caminho da prosperidade continua depois dela.”</blockquote>
 <p><strong>As três páginas foram reunidas. As nove palavras foram reveladas. O segredo agora está em suas mãos.</strong></p>
 
-<div class="divider"></div><p class="kicker chapter-start">Capítulo 6</p><h2>Depois da terceira noite: o caminho da abundância</h2>
+<div class="divider"></div><div class="chapter-heading"><p class="kicker chapter-start">Capítulo 6</p><h2>Depois da terceira noite: o caminho da abundância</h2></div>
 <p>O manuscrito havia sido fechado. As três páginas estavam completas. Mas a guardiã ainda tinha uma última mensagem para aqueles que chegassem ao fim da jornada.</p>
 <p>Na última folha do manuscrito, havia algo que não aparecia nas três páginas anteriores. Não era uma oração. Não era uma sequência de palavras. Era uma carta.</p>
 <p>A guardiã havia escrito aquela mensagem sabendo que, um dia, alguém encontraria o manuscrito e chegaria até o final da terceira noite.</p>
@@ -298,7 +305,7 @@ h2{text-align:center;color:#493523;font-size:clamp(1.7rem,5vw,2.4rem);font-weigh
 <blockquote>“Não procures a abundância apenas nos grandes acontecimentos.<br><br>Ela também está na oportunidade que reconheces, na dívida que consegues quitar, no trabalho que realizas com dedicação, na ideia que finalmente colocas em prática e na tranquilidade que constróis para aqueles que amas.<br><br>Não desprezes os pequenos começos.<br><br>Muitas vezes, aquilo que transforma uma vida não chega como uma tempestade.<br><br>Chega como uma pequena porta que finalmente aprendeste a enxergar.”</blockquote>
 <p>Ao lado da mensagem, havia o desenho de uma chave antiga. Ninguém sabia o que ela abria. Talvez fosse apenas um símbolo. Ou talvez fosse a última maneira que a guardiã encontrou de lembrar que nenhum manuscrito poderia caminhar no lugar daquele que o havia descoberto.</p>
 
-<div class="divider"></div><p class="kicker chapter-start">Epílogo</p><h2>As páginas agora estão em suas mãos</h2>
+<div class="divider"></div><div class="chapter-heading"><p class="kicker chapter-start">Epílogo</p><h2>As páginas agora estão em suas mãos</h2></div>
 <p>Agora você conhece a história das três páginas. Conhece as nove palavras e a oração que as reúne.</p>
 <p>A primeira página ensinou que todo caminho começa com um despertar. A segunda revelou que a abundância precisa ser cultivada com fé, intenção e atitudes. A terceira mostrou que receber também significa reconhecer, agradecer e cuidar daquilo que conquistamos.</p>
 <p>Talvez você tenha chegado até estas páginas procurando uma resposta para suas dificuldades financeiras. Talvez deseje pagar suas dívidas, conquistar uma casa, realizar um sonho antigo ou simplesmente viver sem o peso constante das preocupações com dinheiro.</p>
